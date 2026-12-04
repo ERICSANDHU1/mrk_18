@@ -8,7 +8,7 @@
 ## 🚀 The app (what actually gets deployed)
 
 | Folder | What it is | Stack | Deploys to |
-|---|---|---|---|
+|---|---|---|---|.
 | **`web/`** | **Frontend** — landing page + the app UI | Next.js 16 + Clerk auth | **Vercel** → `mrk18.com` |
 | **`execution/`** | **Backend** — the API + the AI pipeline | Python · FastAPI · LangGraph | **Render** → `api.mrk18.com` |
 
